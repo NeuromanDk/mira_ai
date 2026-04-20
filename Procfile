@@ -1,0 +1,1 @@
+worker: python mira.py
